@@ -13,5 +13,5 @@ option I :address or ip address
        s :short names
        y :NIS/YP domain name 
        V : version 
-
+![.png](https://github.com/meghaspatil1/meghaspatil/blob/master/Screenshot%20(4).png)
 option h :help the and print
